@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>File Viewer</title>
+    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+    <meta http-equiv="Content-Security-Policy" content="
+      default-src 'self';
+      img-src 'self' data: image-res: https://*.tile.openstreetmap.org https://*.tile.openstreetmap.com;
+      media-src 'self' video-res:;
+      script-src 'self';
+      font-src 'self' data:;
+      style-src 'self' 'unsafe-inline';
+    ">
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
